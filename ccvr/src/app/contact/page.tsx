@@ -79,7 +79,7 @@ export default function ContactPage() {
                     <div>
                       <p className="font-medium text-anthracite">Horaires</p>
                       <p className="body-l text-gris-moyen">
-                        Lundi — Vendredi : 8h30 - 18h30
+                        Lundi — Vendredi : 8h30 - 16h30
                       </p>
                     </div>
                   </div>

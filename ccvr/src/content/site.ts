@@ -21,7 +21,7 @@ export const siteConfig = {
     {
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       opens: "08:30",
-      closes: "18:30",
+      closes: "16:30",
     },
   ],
   rdvUrl: "https://www.doctolib.fr/maison-de-sante/saint-raphael/clinique-cardio-vasculaire-raphaeloise/booking/new-patient?specialityId=16&speciality_ids%5B%5D=16&source=deep_link",

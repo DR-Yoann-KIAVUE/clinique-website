@@ -43,7 +43,7 @@ export function LocationSection() {
                   <Clock size={20} strokeWidth={1.2} className="mt-0.5 shrink-0 text-cardinal" />
                   <div>
                     <p className="font-medium text-anthracite">Horaires</p>
-                    <p className="body-m text-gris-moyen">Lundi - Vendredi : 8h30 - 18h30</p>
+                    <p className="body-m text-gris-moyen">Lundi - Vendredi : 8h30 - 16h30</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
